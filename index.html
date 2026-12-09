@@ -11,27 +11,21 @@ h3{font:600 12px Inter;text-transform:uppercase;letter-spacing:.06em;color:#1b24
 .lead{font-size:17px;color:#3d3f52;margin:0 0 22px}
 nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 36px}nav.toc a{border:1px solid #a9b0f7;background:#fff;color:#1b2478;text-decoration:none;padding:6px 12px;font-size:14px}
 .key{font-size:13px;color:#555870;margin:0 0 14px}
-.mags{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 48px}
-.mag{background:#fff;border:1px solid #cdd1fb;padding:14px 16px;font-size:14px}
-.mag b{display:block;color:#0d123c;margin-bottom:4px}.mag p{margin:0 0 8px;color:#3d3f52}
-.mag .st{font-size:12px;padding:2px 7px;display:inline-block}.ready{background:#3547f0;color:#fff}.build{background:#eceefe;color:#1b2478}.ask{background:#ffe0e0;color:#8a1f1f}
-.mag a{color:#fff}.mag .for{display:block;font-size:12px;color:#555870;margin-top:6px}
 section.camp{background:#fff;border:1px solid #cdd1fb;padding:28px 32px;margin-bottom:26px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}.meta span{background:#eceefe;color:#1b2478;font-size:13px;padding:3px 9px}.meta span.m{background:#3547f0;color:#fff}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .mail{border:1px solid #cdd1fb;background:#fbfbff;padding:14px 16px;white-space:pre-wrap;font:14px/1.6 Inter,sans-serif}
 .lab{display:block;font:600 12px Inter,sans-serif;color:#3547f0;text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px;white-space:normal}
-.lab i{font-style:normal;color:#555870;text-transform:none;letter-spacing:0;font-weight:500}
-.subj{display:block;font-weight:600;margin-bottom:6px}.ps{color:#555870}
-.v{background:#fff3c4;font-family:'Geist Mono',monospace;font-size:12.5px;padding:0 3px}
+.lab small{font-size:12px;color:#555870;text-transform:none;letter-spacing:0;font-weight:500}
+.subj{display:block;font-weight:600;margin-bottom:6px}
+.v{background:#fff3c4;border-bottom:1px solid #e9cf62;padding:0 2px}
 .gap{background:#ffe0e0;font-family:'Geist Mono',monospace;font-size:12.5px;padding:0 3px}
 .dm{border-left:3px solid #3547f0;background:#f5f6fe;padding:10px 14px;white-space:pre-wrap}
 .note{color:#555870;font-size:14px;margin:10px 0 0}
 .learn{background:#0d123c;color:#e4e7ff;padding:26px 32px;margin:40px 0 22px}.learn h2{color:#fff}.learn li{margin:6px 0}.learn .small{color:#a9b0f7;font-size:13px;margin:10px 0 0}
 table.sig{width:100%;border-collapse:collapse;font-size:14px}.sig th,.sig td{border:1px solid #cdd1fb;padding:8px 12px;text-align:left;vertical-align:top}.sig th{background:#eceefe;color:#1b2478}
-.open{background:#fff;border:1px solid #cdd1fb;padding:22px 30px;margin-bottom:60px}.open li{margin:5px 0}
-@media(max-width:900px){.pair{grid-template-columns:1fr}.mags{grid-template-columns:1fr 1fr}h1{font-size:30px}}
-@media print{.draft,nav.toc{display:none}section.camp{break-inside:avoid}}
+@media(max-width:900px){.pair{grid-template-columns:1fr}h1{font-size:30px}}
+@media print{.draft,nav.toc{display:none}.mail,.ex,.dm,.lm,.pcard{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 .sp{border:1px dashed #3547f0;background:#f0f2ff;color:#1b2478;font-family:'Geist Mono',monospace;font-size:12.5px;padding:0 3px}
 .subj .sp{font-weight:500}
@@ -45,8 +39,6 @@ table.sig{width:100%;border-collapse:collapse;font-size:14px}.sig th,.sig td{bor
 .pcard b{font:400 18px 'Libre Baskerville',Georgia,serif;color:#0d123c}.pcard p{margin:8px 0 0;color:#3d3f52}.pcard .t{color:#555870;font-size:13px}
 .pcard em{font-style:normal;font-weight:600;color:#1b2478}
 .step{display:block;font:600 12px Inter;color:#555870;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 6px}
-.mag .rank{float:right;font:400 22px 'Libre Baskerville',Georgia,serif;color:#a9b0f7}
-.mag .need{display:block;margin-top:8px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
 .steps div{border-top:2px solid #3547f0;padding-top:10px}.steps .when{font-size:12px;color:#a9b0f7;text-transform:uppercase;letter-spacing:.05em}.steps b{display:block;color:#fff;margin:4px 0}.steps p{margin:0;font-size:14px}
 .learn a,.camp a{color:#3547f0}
@@ -59,24 +51,44 @@ table.sig{width:100%;border-collapse:collapse;font-size:14px}.sig th,.sig td{bor
 @media(max-width:900px){.two{grid-template-columns:1fr}}
 .prev{border:1px solid #cdd1fb;background:#fbfbff;padding:14px}.prev img{width:100%;display:block;border:1px solid #e3e6fd}.prev p{font-size:14px;color:#3d3f52;margin:10px 0 0}
 .pages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.op{background:#e6f4ea;border-left:3px solid #2e8b57;padding:1px 5px}.op b{font:600 10px Inter;text-transform:uppercase;letter-spacing:.05em;color:#2e8b57;margin-right:4px}
+.op{background:#e6f4ea;border-left:3px solid #2e8b57;padding:1px 5px}.op b{font:600 11px Inter;text-transform:uppercase;letter-spacing:.05em;color:#2e8b57;margin-right:4px}
 .f{background:#fff3c4;padding:0 2px}
 .exgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .ex{border:1px solid #cdd1fb;padding:16px;background:#fff;display:flex;flex-direction:column;gap:10px}
 .exh .tag{display:inline-block;background:#3547f0;color:#fff;font-weight:600;padding:1px 8px;margin-right:8px}
 .exh b{font:400 19px 'Libre Baskerville',Georgia,serif;color:#0d123c}.exh p{margin:6px 0 0;font-size:14px;color:#3d3f52}.exh .sit{color:#555870;font-size:13px;margin-top:2px}
 @media(max-width:900px){.exgrid{grid-template-columns:1fr}}
+.asks{background:#fff;border:1px solid #cdd1fb;border-left:4px solid #c0392b;padding:22px 28px;margin:0 0 26px}
+.asks h2{font-size:23px}.asks ol{margin:12px 0 0;padding-left:20px}.asks li{margin:10px 0;color:#3d3f52}.asks li b{color:#0d123c}.asks a{color:#3547f0}
+.claims{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}.claims span{background:#ffe0e0;color:#8a1f1f;font-size:13px;padding:2px 9px}
+.vars{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:10px}.vars a{display:block;border:1px solid #cdd1fb;background:#fff;text-decoration:none;color:#0d123c}
+.vars .im{height:230px;overflow:hidden;border-bottom:1px solid #e3e6fd;background:#eceefe}.vars img{width:100%;display:block}
+.vars span{display:block;padding:10px 12px;font-size:13px;color:#3d3f52}.vars b{display:block;font-size:14px;color:#0d123c;margin-bottom:2px}
+@media(max-width:900px){.vars{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.wrap{padding:0 14px}section.camp{padding:18px}.facts,.steps{grid-template-columns:1fr}.asks{padding:18px}}
 </style></head><body>
-</head><body>
-<div class="draft">Working draft, 8 December (updated). Nothing here is approved or live. Ali reviews every message before it goes out.</div>
+<div class="draft">Draft for review, 9 December. Nothing is live yet. Ali approves every message before it goes out.</div>
 <div class="wrap">
 
 <h1>Claims hiring: copy and lead magnets</h1>
-<p class="lead">The first US campaign, reaching claims teams that are hiring. Two lead magnets, three email styles to test against each other, a follow-up for each persona, a track for champions, and LinkedIn for Ali and Gustavo.</p>
-<p class="key"><span class="v">{{yellow}}</span> filled in per person &nbsp;·&nbsp; <span class="sp">a / b</span> wording rotates between sends &nbsp;·&nbsp; <span class="op"><b>opener</b></span> changes by hiring situation &nbsp;·&nbsp; <span class="gap">[red]</span> needs MarvelX input</p>
+<p class="lead">The first US campaign, reaching claims teams that are hiring. Three email styles to test against each other, a follow-up for each persona, a track for champions, LinkedIn for Ali and Gustavo, and two lead magnets.</p>
+<p class="key"><span class="v">Yellow</span> changes per person (sample values shown) &nbsp;·&nbsp; <span class="sp">a / b</span> wording rotates between sends &nbsp;·&nbsp; <span class="op"><b>opener</b></span> changes by hiring situation &nbsp;·&nbsp; <span class="gap">[red]</span> needs MarvelX input</p>
 <nav class="toc">
-<a href="#mags">Lead magnets</a><a href="#who">Who gets what</a><a href="#openers">Openers</a><a href="#e1">Email 1</a><a href="#e2">Email 2</a><a href="#e3">Email 3</a><a href="#examples">Examples by persona</a><a href="#mutual">Mutuals</a><a href="#champ">Champions</a><a href="#li">LinkedIn</a><a href="#test">How we test</a>
+<a href="#asks">What we need</a><a href="#mags">Lead magnets</a><a href="#who">Who gets what</a><a href="#openers">Opening lines</a><a href="#e1">Email 1</a><a href="#e2">Email 2</a><a href="#e3">Email 3</a><a href="#examples">Examples by persona</a><a href="#mutual">Mutuals and non-profits</a><a href="#champ">Champions</a><a href="#li">LinkedIn</a><a href="#test">How we test</a>
 </nav>
+
+<div class="asks" id="asks">
+<h2>What we need from you by Friday 11 December</h2>
+<p class="note" style="margin:4px 0 0">So we can build the lists and the lead magnets in time to go live on Tuesday 15 December.</p>
+<ol>
+<li><b>OK the emails.</b> The three email 1 styles, the follow-ups and email 3. Change anything that doesn't sound like Ali. <a href="#e1">See the emails</a></li>
+<li><b>Confirm what we can say the agents do.</b> The emails and the role split say MarvelX agents:
+<div class="claims"><span>read claim documents, including scans and photos</span><span>check coverage</span><span>flag anything odd</span><span>request and chase missing documents</span><span>key data into the claims system</span><span>answer routine status questions</span><span>log every step</span></div>
+A yes or no on each is enough. Nothing goes out that you haven't confirmed.</li>
+<li><b>Check the role split.</b> Confirm or correct who does each of the 13 duties, and pick one of the five designs. <a href="#mags">See the designs</a></li>
+<li><b>The guide.</b> Can we send your six-criteria PDF as it is, numbers included, or would you rather we link to it on your site?</li>
+</ol>
+</div>
 
 <div class="facts">
 <div><b>Campaign 1</b><span>Evergreen: an account enters the week a new claims role is posted</span></div>
@@ -89,35 +101,41 @@ table.sig{width:100%;border-collapse:collapse;font-size:14px}.sig th,.sig td{bor
 <h2>Lead magnets: two for the whole campaign</h2>
 <p class="note" style="margin:0 0 14px">Same two for every persona. Prospects get them by replying, so the emails carry no links.</p>
 <div class="two">
-<div class="lm"><span class="num">1</span><b>Role split</b><p>The prospect's open role, each duty marked "needs a licensed handler" or "an agent could take it". Built from their own job posting, so it fits every account in the campaign.</p>
-<dl><dt>Used in</dt><dd>Email 1, every style and persona · LinkedIn</dd><dt>Ready</dt><dd>14 December</dd><dt>Needs</dt><dd><span class="gap">[which tasks we can say an agent handles]</span></dd></dl></div>
-<div class="lm"><span class="num">2</span><b>Six criteria for evaluating AI claims agents</b><p>MarvelX's own guide. It works for any vendor, so it reads as help, not a pitch.</p>
-<dl><dt>Used in</dt><dd>Email 2, every persona, framed for each</dd><dt>Ready</dt><dd>14 December, as the <a href="lead-magnets/marvelx-six-criteria-ai-claims-agents.pdf">PDF</a></dd><dt>Needs</dt><dd><span class="gap">[PDF or link; OK on the numbers in it]</span></dd></dl></div>
+<div class="lm"><span class="num">1</span><b>Role split</b><p>The prospect's open role, taken from their own job posting. Each duty is marked: an agent takes it, the agent prepares it for a handler to decide, or a licensed handler keeps it. Because it's built from their posting, it fits every account in the campaign.</p>
+<dl><dt>Used in</dt><dd>Email 1, every style and persona · LinkedIn</dd><dt>Ready</dt><dd>14 December</dd><dt>Needs</dt><dd><span class="gap">[confirm who does each duty; pick a design]</span></dd></dl></div>
+<div class="lm"><span class="num">2</span><b>Six criteria for evaluating AI claims agents</b><p>MarvelX's own guide. It applies to any vendor, MarvelX included.</p>
+<dl><dt>Used in</dt><dd>Email 2, every persona, framed for each</dd><dt>Ready</dt><dd>14 December, as the <a href="lead-magnets/marvelx-six-criteria-ai-claims-agents.pdf">PDF</a>, unless you'd rather we link to your site</dd><dt>Needs</dt><dd><span class="gap">[OK on the numbers in it]</span></dd></dl></div>
 </div>
-<h3>What they look like</h3>
-<div class="two">
-<div class="prev"><a href="lead-magnets/8-role-split.html"><img src="lead-magnets/previews/role-split.png" alt="Role split page, example"></a><p><b>Role split</b>: a page per prospect, in MarvelX's site design. Their posting's duties, each labelled. Example company and duties for now. <a href="lead-magnets/8-role-split.html">Open the draft</a></p></div>
-<div class="prev"><div class="pages"><img src="lead-magnets/previews/guide-1.png" alt="Guide page 1"><img src="lead-magnets/previews/guide-2.png" alt="Guide page 2"><img src="lead-magnets/previews/guide-3.png" alt="Guide page 3"></div><p><b>Six-criteria guide</b>: MarvelX's 9-page guide as it is today, sent as the PDF. <a href="lead-magnets/marvelx-six-criteria-ai-claims-agents.pdf">Open the PDF</a></p></div>
+<h3>Role split: five designs to choose from</h3>
+<p class="note" style="margin:0 0 4px">Same content in each, for a made-up prospect. Only the look changes. Click one to open it.</p>
+<div class="vars">
+<a href="lead-magnets/8-role-split-v1.html"><div class="im"><img src="lead-magnets/previews/role-split-v1.png" alt="Design 1"></div><span><b>1 · Editorial report</b>Reads like a research note, numbered sections</span></a>
+<a href="lead-magnets/8-role-split-v2.html"><div class="im"><img src="lead-magnets/previews/role-split-v2.png" alt="Design 2"></div><span><b>2 · Modern cards</b>Three number cards, duties as rows</span></a>
+<a href="lead-magnets/8-role-split-v3.html"><div class="im"><img src="lead-magnets/previews/role-split-v3.png" alt="Design 3"></div><span><b>3 · Print-ready memo</b>Two pages, easy to forward or print</span></a>
+<a href="lead-magnets/8-role-split-v4.html"><div class="im"><img src="lead-magnets/previews/role-split-v4.png" alt="Design 4"></div><span><b>4 · Grouped by owner</b>Navy header, duties grouped by who does them</span></a>
+<a href="lead-magnets/8-role-split-v5.html"><div class="im"><img src="lead-magnets/previews/role-split-v5.png" alt="Design 5"></div><span><b>5 · Annotated posting</b>Their job ad, with our notes beside each line</span></a>
 </div>
+<h3>Six-criteria guide</h3>
+<div class="prev" style="max-width:560px"><div class="pages"><img src="lead-magnets/previews/guide-1.png" alt="Guide page 1"><img src="lead-magnets/previews/guide-2.png" alt="Guide page 2"><img src="lead-magnets/previews/guide-3.png" alt="Guide page 3"></div><p>MarvelX's 9-page guide as it is today. <a href="lead-magnets/marvelx-six-criteria-ai-claims-agents.pdf">Open the PDF</a></p></div>
 <h3>The reply that sends each one</h3>
 <div class="two">
-<div class="mail"><span class="lab">When they ask for the role split</span>Here it is, <span class="v">{{first_name}}</span>: <span class="v">{{link}}</span>
+<div class="mail"><span class="lab">When they ask for the role split</span>Here it is, <span class="v">Alex</span>: <span class="v">link to their page</span>
 
-Your <span class="v">{{claims examiner}}</span> posting, duty by duty: what an agent could take and what stays with a licensed handler.
+Your <span class="v">claims examiner</span> posting, duty by duty: what an agent could take and what stays with a licensed handler.
 
-Want to see it on a claim like yours? 20 minutes: <span class="v">{{calendar link}}</span>
+Want to see it on a claim like yours? 20 minutes: <span class="v">calendar link</span>
 
 Ali</div>
-<div class="mail"><span class="lab">When they ask for the guide</span>Here's the guide, <span class="v">{{first_name}}</span> (attached).
+<div class="mail"><span class="lab">When they ask for the guide</span>Here's the guide, <span class="v">Alex</span> (attached).
 
-If you'd like to put us through the six questions, happy to: <span class="v">{{calendar link}}</span>
+If you want to test us against the six questions, here's 20 minutes: <span class="v">calendar link</span>
 
 Ali</div>
 </div>
 <h3>Later, not at launch</h3>
 <table class="sig">
 <tr><th style="width:26%">Hours and cost in the role split</th><td>Once MarvelX shares a typical ramp-up for a new handler and the hours-saved range used in proposals, the role split adds what the agent-ready duties cost in handler time. Same asset, more in it.</td></tr>
-<tr><th>Touch count benchmark</th><td>Tested against the guide in email 2 in January, once there's a source for the peer figures. <a href="lead-magnets/7-touch-count-benchmark.html">Draft</a></td></tr>
+<tr><th>Touch count benchmark</th><td>Tested against the guide in email 2 in January, once there's a source for the peer figures.</td></tr>
 </table>
 </section>
 
@@ -127,7 +145,7 @@ Ali</div>
 <div class="pcard"><span class="tag">A</span><b>Executives</b><p class="t">CEO, President, Founder, COO, General Manager</p><p><em>Angle:</em> a salary that takes months to pay off</p></div>
 <div class="pcard"><span class="tag">B</span><b>Claims leaders</b><p class="t">Head, VP or Director of Claims, Claims Operations</p><p><em>Angle:</em> the desk, and which tasks need a licensed handler and which don't</p></div>
 <div class="pcard"><span class="tag">C</span><b>Transformation</b><p class="t">Transformation, digital, innovation and claims automation leads</p><p><em>Angle:</em> getting from a demo to something handlers trust</p></div>
-<div class="pcard"><span class="tag">D</span><b>Champions</b><p class="t">Claims managers, supervisors and team leads, claims process, quality and business analysts with an interest in AI</p><p><em>Angle:</em> covering the gap on their own desk, and something to take to their boss</p></div>
+<div class="pcard"><span class="tag">D</span><b>Champions</b><p class="t">Claims managers, supervisors and team leads, claims process, quality and business analysts with an interest in AI or automation</p><p><em>Angle:</em> covering the gap on their own desk, and something to take to their boss</p></div>
 </div>
 
 </section>
@@ -137,50 +155,56 @@ Ali</div>
 <p class="note" style="margin-bottom:14px">Used in the control email and on LinkedIn. Picked per account from the job postings. In the emails, <span class="op"><b>opener</b> …</span> marks where it goes, shown with the first one.</p>
 <table class="sig">
 <tr><th style="width:26%">Situation</th><th>Opener</th></tr>
-<tr><td>One role, posted in the last 30 days</td><td>Since you're hiring for a <span class="v">{{claims examiner}}</span>, I'd guess claims volume is growing faster than the team.</td></tr>
-<tr><td>3 or more claims roles open</td><td>Since you're hiring for <span class="v">{{4}}</span> claims roles at once, I'd guess the desk is stretched.</td></tr>
-<tr><td>A role open 60+ days</td><td>Since your <span class="v">{{claims examiner}}</span> role has been open for a while, I'd guess good handlers are hard to find.</td></tr>
-<tr><td>Claims leadership or claims ops role</td><td>Since you're hiring for a <span class="v">{{claims operations manager}}</span>, I'd guess claims operations is getting a fresh look.</td></tr>
+<tr><td>One role, posted in the last 30 days</td><td>Since you're hiring for a <span class="v">claims examiner</span>, I'd guess claims volume is growing faster than the team.</td></tr>
+<tr><td>3 or more claims roles open</td><td>Since you're hiring for <span class="v">4</span> claims roles at once, I'd guess the desk is stretched.</td></tr>
+<tr><td>A role open 60+ days</td><td>Since your <span class="v">claims examiner</span> role has been open for a while, I'd guess good handlers are hard to find.</td></tr>
+<tr><td>Claims leadership or claims ops role</td><td>Since you're hiring for a <span class="v">claims operations manager</span>, I'd guess claims operations is getting a fresh look.</td></tr>
+</table>
+<h3>What changes per person</h3>
+<table class="sig">
+<tr><th style="width:26%">First name, company</th><td>From the contact and company record, cleaned up (no "Inc.", no capitals).</td></tr>
+<tr><th>Open role</th><td>The job title from their posting, cleaned up, with "a" or "an" in front so it reads right ("an auto claims examiner").</td></tr>
+<tr><th>Number of roles</th><td>How many claims roles they have open at once. Only used in the 3-or-more opener.</td></tr>
+<tr><th>Duty counts</th><td>From their posting. Used in the role split, and in the duty count style when two or more duties are admin.</td></tr>
 </table>
 </section>
 
 <section class="camp" id="e1">
-<h2>Email 1 (day 0): two cheeky styles and a control, one offer</h2>
+<h2>Email 1 (day 0): three styles, one offer</h2>
 <div class="meta"><span>Personas A, B and C get all three</span><span>All offer the role split</span><span>Subject lines rotate within each style</span></div>
-<h3>&nbsp;</h3>
-<div class="pair">
-<div class="mail"><span class="lab">1 · Only worth a reply if <i>· cheeky</i></span><span class="subj">Subject: <span class="sp">only if you still re-key / {{claims examiner}} question</span></span><span class="sp">Hi / Hey</span> <span class="v">{{first_name}}</span>,
+<div class="three">
+<div class="mail"><span class="lab">1 · Only worth a reply if <small>· direct</small></span><span class="subj">Subject: <span class="sp">only if you still re-key / claims examiner role</span></span><span class="sp">Hi / Hey</span> <span class="v">Alex</span>,
 
 This is only worth a reply if your handlers still re-key claim data by hand.
 
-If they do, your new <span class="v">{{claims examiner}}</span> will too.
+If they do, your new <span class="v">claims examiner</span> will too.
 
-I split the <span class="v">{{claims examiner}}</span> role into what needs a licensed handler and what an AI agent could take. <span class="sp">Want it? / Should I send it?</span>
+I split the <span class="v">claims examiner</span> role into what needs a licensed handler and what an AI agent could take. <span class="sp">Want it? / Should I send it?</span>
 
 Ali
 <span class="offer">Offer: role split</span></div>
 
-<div class="mail"><span class="lab">2 · Picture this <i>· cheeky, story</i></span><span class="subj">Subject: <span class="sp">picture this / your new {{claims examiner}}'s first week</span></span>Picture this, <span class="v">{{first_name}}</span>.
+<div class="mail"><span class="lab">2 · Picture this <small>· story</small></span><span class="subj">Subject: <span class="sp">picture this / your new claims examiner's first week</span></span>Picture this, <span class="v">Alex</span>.
 
-Your new <span class="v">{{claims examiner}}</span> that you are hiring for starts on Monday.
+Your new <span class="v">claims examiner</span> that you are hiring for starts on Monday.
 
 Intake and first read? Done before they log in.
 Missing documents? Already requested.
 
 They spend week one on decisions.
 
-That's the work our AI agents take off claims desks. I mapped which parts of the <span class="v">{{claims examiner}}</span> role they could take and which need a licensed handler. <span class="sp">Want it? / Should I send it?</span>
+That's the work our AI agents take off claims desks. I mapped which parts of the <span class="v">claims examiner</span> role they could take and which need a licensed handler. <span class="sp">Want it? / Should I send it?</span>
 
 Ali
 <span class="offer">Offer: role split</span></div>
 
-<div class="mail"><span class="lab">3 · Control <i>· standard style</i></span><span class="subj">Subject: <span class="sp">claims capacity at {{company}} / {{claims examiner}} opening</span></span><span class="sp">Hi / Hello</span> <span class="v">{{first_name}}</span>,
+<div class="mail"><span class="lab">3 · Control <small>· standard</small></span><span class="subj">Subject: <span class="sp">claims capacity at Lakeshore / claims examiner opening</span></span><span class="sp">Hi / Hey</span> <span class="v">Alex</span>,
 
-<span class="op"><b>opener</b> Since you're hiring for a <span class="v">{{claims examiner}}</span>, I'd guess claims volume is growing faster than the team.</span>
+<span class="op"><b>opener</b> Since you're hiring for a <span class="v">claims examiner</span>, I'd guess claims volume is growing faster than the team.</span>
 
 At MarvelX we build AI agents for claims teams. They read documents, check coverage and flag anything odd. Your handlers still make every call.
 
-I put together a one-page split of the <span class="v">{{claims examiner}}</span> role: what needs a licensed handler and what an agent can take. <span class="sp">Would that help? / Want me to send it?</span>
+I put together a one-page split of the <span class="v">claims examiner</span> role: what needs a licensed handler and what an agent can take. <span class="sp">Would that help? / Want me to send it?</span>
 
 Ali
 <span class="offer">Offer: role split</span></div>
@@ -188,31 +212,31 @@ Ali
 <h3>On the bench: swap in when a style drops out</h3>
 <p class="note" style="margin:0 0 10px">All make the same offer: the role split.</p>
 <div class="three">
-<div class="mail"><span class="lab">Duty count</span><span class="sp">Hi / Hey</span> <span class="v">{{first_name}}</span>,
+<div class="mail"><span class="lab">Duty count</span><span class="sp">Hi / Hey</span> <span class="v">Alex</span>,
 
-<span class="op"><b>opener</b> Since you're hiring for a <span class="v">{{claims examiner}}</span>, I'd guess claims volume is growing faster than the team.</span>
+<span class="op"><b>opener</b> Since you're hiring for a <span class="v">claims examiner</span>, I'd guess claims volume is growing faster than the team.</span>
 
-Of the <span class="v">{{11}}</span> duties in that role, <span class="v">{{5}}</span> are intake, chasing documents or data entry. None need a license.
+Of the <span class="v">11</span> duties in that role, <span class="v">5</span> are intake, chasing documents or data entry. None need a license.
 
-I split the <span class="v">{{claims examiner}}</span> role into what needs a licensed handler and what an AI agent could take. <span class="sp">Want it? / Should I send it?</span>
+I split the <span class="v">claims examiner</span> role into what needs a licensed handler and what an AI agent could take. <span class="sp">Want it? / Should I send it?</span>
 
 Ali</div>
-<div class="mail"><span class="lab">Hire or automate</span><span class="sp">Hi / Hey</span> <span class="v">{{first_name}}</span>,
+<div class="mail"><span class="lab">Hire or automate</span><span class="sp">Hi / Hey</span> <span class="v">Alex</span>,
 
-<span class="op"><b>opener</b> Since you're hiring for a <span class="v">{{claims examiner}}</span>, I'd guess claims volume is growing faster than the team.</span>
+<span class="op"><b>opener</b> Since you're hiring for a <span class="v">claims examiner</span>, I'd guess claims volume is growing faster than the team.</span>
 
-A new <span class="v">{{claims examiner}}</span> costs a full salary for months before carrying a full caseload. Part of that work doesn't need a license.
+A new <span class="v">claims examiner</span> costs a full salary for months before carrying a full caseload. Part of that work doesn't need a license.
 
 I split the role into what needs a licensed handler and what an agent could take. <span class="sp">Want to see it? / Should I send it?</span>
 
 Ali</div>
-<div class="mail"><span class="lab">The catch</span><span class="subj">Subject: <span class="sp">the catch</span></span>Hi <span class="v">{{first_name}}</span>, this will sound too good to be true.
+<div class="mail"><span class="lab">The catch</span><span class="subj">Subject: <span class="sp">the catch</span></span>Hi <span class="v">Alex</span>, this will sound too good to be true.
 
-Since you're hiring for a <span class="v">{{claims examiner}}</span>, we'd like to take intake, document chasing and re-keying off your team.
+Since you're hiring for a <span class="v">claims examiner</span>, we'd like to take intake, document chasing and re-keying off your team.
 
 The catch? The agents only take the repetitive part. Your handlers still decide every claim.
 
-I split the <span class="v">{{claims examiner}}</span> role into what needs a licensed handler and what an agent could take. <span class="sp">Want it? / Should I send it?</span>
+I split the <span class="v">claims examiner</span> role into what needs a licensed handler and what an agent could take. <span class="sp">Want it? / Should I send it?</span>
 
 Ali</div>
 </div>
@@ -221,25 +245,21 @@ Ali</div>
 <section class="camp" id="e2">
 <h2>Email 2 (day 3, same thread): the guide, framed by persona</h2>
 <div class="three">
-<div class="mail"><span class="lab">A · Executives</span><span class="v">{{first_name}}</span>, one more thought on the <span class="v">{{claims examiner}}</span> hire.
-
-A new handler takes months to train. An agent learns from every correction your team makes.
+<div class="mail"><span class="lab">A · Executives</span><span class="v">Alex</span>, a new <span class="v">claims examiner</span> takes months to get up to speed. Until then, your handlers carry the extra files.
 
 We wrote a short guide: six questions to ask any AI claims vendor. <span class="sp">Want a copy? / Should I send it?</span>
 
 Ali
 <span class="offer">Offer: six-criteria guide</span></div>
 
-<div class="mail"><span class="lab">B · Claims leaders</span><span class="v">{{first_name}}</span>, a different angle.
-
-If agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
+<div class="mail"><span class="lab">B · Claims leaders</span><span class="v">Alex</span>, if agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
 
 We wrote a short guide on that: six questions to ask any AI claims vendor. <span class="sp">Want a copy? / Should I send it over?</span>
 
 Ali
 <span class="offer">Offer: six-criteria guide</span></div>
 
-<div class="mail"><span class="lab">C · Transformation</span><span class="v">{{first_name}}</span>, if <span class="v">{{company}}</span> is looking at AI for claims, we wrote a short guide: six questions to ask any vendor, us included.
+<div class="mail"><span class="lab">C · Transformation</span><span class="v">Alex</span>, if <span class="v">Lakeshore</span> is looking at AI for claims, we wrote a short guide: six questions to ask any vendor, us included.
 
 <span class="sp">Want a copy? / Should I send it over?</span>
 
@@ -250,13 +270,14 @@ Ali
 
 <section class="camp" id="e3">
 <h2>Email 3 (day 7, same thread): close and ask for a name</h2>
-<div class="mail" style="max-width:560px"><span class="lab">Every persona</span><span class="v">{{first_name}}</span>, I'll leave it here.
+<div class="mail" style="max-width:560px"><span class="lab">Every persona</span><span class="v">Alex</span>, I'll leave it here.
 
-If someone else runs claims operations, who should I talk to?
+If someone else on your team should see this, who would that be?
 
 If the timing's off, please let me know. I'll check back <span class="sp">in the new year / in a few months</span>.
 
 Ali</div>
+<p class="note">"In the new year" only goes out on sends before 31 December.</p>
 </section>
 
 <section class="camp" id="examples">
@@ -273,9 +294,7 @@ At MarvelX we build AI agents for claims teams. They read documents, check cover
 I put together a one-page split of the <span class="f">claims examiner</span> role: what needs a licensed handler and what an agent can take. Would that help?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Tom</span>, one more thought on the <span class="f">claims examiner</span> hire.
-
-A new handler takes months to train. An agent learns from every correction your team makes.
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Tom</span>, a new <span class="f">claims examiner</span> takes months to get up to speed. Until then, your handlers carry the extra files.
 
 We wrote a short guide: six questions to ask any AI claims vendor. Want a copy?
 
@@ -291,9 +310,7 @@ If they do, your new <span class="f">property adjuster</span> will too.
 I split the <span class="f">property adjuster</span> role into what needs a licensed handler and what an AI agent could take. Want it?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Priya</span>, a different angle.
-
-If agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Priya</span>, if agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
 
 We wrote a short guide on that: six questions to ask any AI claims vendor. Should I send it over?
 
@@ -326,9 +343,7 @@ Since your team is hiring for a <span class="f">claims examiner</span>, I'd gues
 I put together a one-page split of the role: what needs a licensed handler and what an AI agent could take. Useful whether or not you ever talk to us. Want a copy?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Luis</span>, one more thing.
-
-If AI for claims comes up at <span class="f">Harbor</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. Want it?
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Luis</span>, if AI for claims comes up at <span class="f">Harbor</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. Want it?
 
 Ali</div>
 </div>
@@ -337,7 +352,7 @@ Ali</div>
 
 <section class="camp" id="mutual">
 <h2>Mutuals and non-profits</h2>
-<div class="meta"><span>About 200 companies on the US list so far, mostly carriers</span><span>Picked from the non-profit / mutual column, plus names like Mutual, Reciprocal, Exchange, Farm Bureau</span></div>
+<div class="meta"><span>About 200 companies on the US list so far, mostly carriers</span><span>Picked from the non-profit / mutual flag in your company list, plus names like Mutual, Reciprocal, Exchange, Farm Bureau</span></div>
 <p class="note">Owned by, or run for, their members. Margin and growth don't move them; looking after members, spending members' money carefully and keeping their people in charge do.</p>
 <table class="sig" style="margin-top:14px">
 <tr><th style="width:24%">Words</th><td>"Members" wherever we'd say policyholders or claimants.</td></tr>
@@ -358,9 +373,7 @@ At MarvelX we build AI agents for claims teams. They read documents and check co
 I put together a one-page split of the <span class="f">property adjuster</span> role: what needs a licensed handler and what an agent can take. Would that help?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Ellen</span>, one more thought on the <span class="f">property adjuster</span> hire.
-
-When it's your members' money, AI in claims has to earn trust. Your handlers need to see why each claim was decided.
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Ellen</span>, with members' money at stake, any AI in claims has to show your handlers why each claim was decided.
 
 We wrote a short guide: six questions to ask any AI claims vendor. Want a copy?
 
@@ -376,9 +389,7 @@ If they do, your new <span class="f">property adjuster</span> will too.
 I split the <span class="f">property adjuster</span> role into what needs a licensed handler and what an AI agent could take. Want it?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Ray</span>, a different angle.
-
-If agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Ray</span>, if agents ever take part of the desk, your handlers will want to see why each claim was decided, and step in when needed.
 
 We wrote a short guide on that: six questions to ask any AI claims vendor. Should I send it over?
 
@@ -411,9 +422,7 @@ Since your team is hiring for a <span class="f">property adjuster</span>, I'd gu
 I put together a one-page split of the role: what needs a licensed handler and what an AI agent could take. Useful whether or not you ever talk to us. Want a copy?
 
 Ali</div>
-<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Sam</span>, one more thing.
-
-If AI for claims comes up at <span class="f">Cedar Valley</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. Want it?
+<div class="mail"><span class="lab">Email 2 · day 3</span><span class="f">Sam</span>, if AI for claims comes up at <span class="f">Cedar Valley</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. Want it?
 
 Ali</div>
 </div>
@@ -425,48 +434,45 @@ Ali</div>
 <div class="meta"><span>1–2 per account, next to the leaders</span><span>AI, automation or process improvement on their profile or posts</span><span>Likely hiring manager for the open role where we can tell</span></div>
 <p class="note">They feel the work but can't buy, so we don't ask them for a meeting. We give them something useful for their desk and ask who should see it. Front-line adjusters and handlers stay out.</p>
 <div class="three" style="margin-top:16px">
-<div class="mail"><span class="lab">Email 1 <i>· day 0</i></span><span class="subj">Subject: <span class="sp">the {{claims examiner}} role / covering the {{claims examiner}} gap</span></span><span class="sp">Hi / Hey</span> <span class="v">{{first_name}}</span>,
+<div class="mail"><span class="lab">Email 1 <small>· day 0</small></span><span class="subj">Subject: <span class="sp">the claims examiner role / covering the claims examiner gap</span></span><span class="sp">Hi / Hey</span> <span class="v">Alex</span>,
 
-Since your team is hiring for a <span class="v">{{claims examiner}}</span>, I'd guess you're helping cover that work until they start.
+Since your team is hiring for a <span class="v">claims examiner</span>, I'd guess you're helping cover that work until they start.
 
 I put together a one-page split of the role: what needs a licensed handler and what an AI agent could take. Useful whether or not you ever talk to us. <span class="sp">Want a copy? / Should I send it?</span>
 
 Ali
 <span class="offer">Offer: role split</span></div>
 
-<div class="mail"><span class="lab">Email 2 <i>· day 3, same thread</i></span><span class="v">{{first_name}}</span>, one more thing.
-
-If AI for claims comes up at <span class="v">{{company}}</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. <span class="sp">Want it? / Should I send it over?</span>
+<div class="mail"><span class="lab">Email 2 <small>· day 3, same thread</small></span><span class="v">Alex</span>, if AI for claims comes up at <span class="v">Lakeshore</span>, we wrote a short guide: six questions to ask any vendor. Handy before the demos start. <span class="sp">Want it? / Should I send it over?</span>
 
 Ali
 <span class="offer">Offer: six-criteria guide</span></div>
 
-<div class="mail"><span class="lab">Email 3 <i>· day 7, same thread</i></span><span class="v">{{first_name}}</span>, last one from me.
+<div class="mail"><span class="lab">Email 3 <small>· day 7, same thread</small></span><span class="v">Alex</span>, last one from me.
 
 If this is worth raising but isn't your call, who should I talk to? Happy to keep you in the loop.
 
 Ali</div>
 </div>
-<h3>LinkedIn (Gustavo)</h3>
-<div class="three">
-<div><span class="step">Connection request</span><div class="dm"><span class="v">{{first_name}}</span>, I run operations at MarvelX and spend a lot of time with claims teams. Good to connect.</div></div>
-<div><span class="step">After they accept</span><div class="dm">Thanks <span class="v">{{first_name}}</span>. What takes most of your desk's time right now: intake, documents or chasing?</div></div>
-<div><span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">{{claims examiner}}</span> role: what needs a license and what an agent can take. Want it?</div></div>
-</div>
 </section>
 
 <section class="camp" id="li">
 <h2>LinkedIn</h2>
-<p class="note" style="margin:0 0 6px">Ali takes the top accounts (3+ roles, roles open 60+ days, leadership hires). Gustavo takes the rest and writes as an operations person. Connection requests are tested with and without a note.</p>
-<div class="pair" style="margin-top:14px">
-<div><h3 style="margin-top:0">Ali</h3>
-<span class="step">Connection request</span><div class="dm"><span class="v">{{first_name}}</span>, since you're hiring for a <span class="v">{{claims examiner}}</span>, thought it'd be good to connect. I work on claims automation at MarvelX.</div>
-<span class="step">After they accept</span><div class="dm">Thanks for connecting, <span class="v">{{first_name}}</span>. How are you covering the <span class="v">{{claims examiner}}</span> work while the role's open?</div>
-<span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">{{claims examiner}}</span> role: what needs a license and what an agent could take. Want it?</div></div>
-<div><h3 style="margin-top:0">Gustavo</h3>
-<span class="step">Connection request</span><div class="dm"><span class="v">{{first_name}}</span>, I run operations at MarvelX and spend a lot of time on claims desks. Good to connect.</div>
-<span class="step">After they accept</span><div class="dm">Thanks <span class="v">{{first_name}}</span>. How's the desk coping with the <span class="v">{{claims examiner}}</span> role still open? In ops, that's where backlogs start.</div>
-<span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">{{claims examiner}}</span> role: what needs a license and what an agent could take. Want it?</div></div>
+<p class="note" style="margin:0 0 6px">Ali takes the top accounts (3+ roles, roles open 60+ days, leadership hires). Gustavo takes the other accounts and the champions. Connection requests are tested with and without a note.</p>
+<div class="three" style="margin-top:14px">
+<div><h3 style="margin-top:0">Ali · leaders, top accounts</h3>
+<span class="step">Connection request</span><div class="dm"><span class="v">Alex</span>, since you're hiring for a <span class="v">claims examiner</span>, thought it'd be good to connect. I'm the CEO of MarvelX. We build AI agents for claims teams.</div>
+<span class="step">After they accept</span><div class="dm">Thanks for connecting, <span class="v">Alex</span>. How are you covering the <span class="v">claims examiner</span> work while the role's open?</div>
+<span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">claims examiner</span> role: what needs a license and what an agent could take. Want it?</div></div>
+<div><h3 style="margin-top:0">Gustavo · leaders, other accounts</h3>
+<span class="step">Connection request</span><div class="dm"><span class="v">Alex</span>, I run operations at MarvelX and spend a lot of time on claims desks. Good to connect.</div>
+<span class="step">After they accept</span><div class="dm">Thanks <span class="v">Alex</span>. How's the desk coping with the <span class="v">claims examiner</span> role still open?</div>
+<span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">claims examiner</span> role: what needs a license and what an agent could take. Want it?</div></div>
+<div><h3 style="margin-top:0">Gustavo · champions</h3>
+<span class="step">Connection request</span><div class="dm"><span class="v">Alex</span>, I run operations at MarvelX and spend a lot of time with claims teams. Good to connect.</div>
+<span class="step">After they accept</span><div class="dm">Thanks <span class="v">Alex</span>. What takes most of your desk's time right now: intake, documents or chasing?</div>
+<span class="step">5–7 days later, no reply</span><div class="dm">I made a one-page split of the <span class="v">claims examiner</span> role: what needs a license and what an agent could take. Want it?</div>
+</div>
 </div>
 </section>
 
